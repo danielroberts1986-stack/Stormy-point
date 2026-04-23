@@ -1,0 +1,255 @@
+export default function StormyPointWebsite() {
+  const services = [
+    {
+      title: "Bird Dog Training",
+      description:
+        "Purpose-driven training for versatile hunting dogs with a focus on obedience, field readiness, confidence, and steady progression.",
+    },
+    {
+      title: "Puppies & Breeding",
+      description:
+        "Well-planned litters centered on sound temperament, drive, structure, and producing dogs that excel in the field and at home.",
+    },
+    {
+      title: "Boarding & Kennel Care",
+      description:
+        "Safe, dependable care for sporting dogs with an emphasis on cleanliness, routine, and a low-stress environment.",
+    },
+    {
+      title: "Premium Dog Food",
+      description:
+        "High-performance nutrition options for active dogs, with straightforward recommendations and local delivery support.",
+    },
+  ];
+
+  const highlights = [
+    "Experienced working-dog handling",
+    "Built for hunters and active families",
+    "Professional, honest communication",
+    "Focused on strong foundations and practical results",
+  ];
+
+  const dogs = [
+    {
+      name: "Started Dogs",
+      text: "Dogs with solid obedience, bird exposure, and foundational field work for owners who want a head start.",
+    },
+    {
+      name: "Finished Companion Hunters",
+      text: "Balanced dogs developed for real-world hunts, home life, and dependable performance in the field.",
+    },
+    {
+      name: "Upcoming Litters",
+      text: "Planned breedings with an emphasis on natural ability, trainability, and the kind of drive bird dog people appreciate.",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-stone-950 text-stone-100">
+      <section className="relative overflow-hidden border-b border-white/10 bg-gradient-to-b from-stone-900 via-stone-950 to-stone-950">
+        <div className="absolute inset-0 opacity-20">
+          <div className="absolute -top-20 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-white blur-3xl" />
+        </div>
+
+        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-20 md:px-10 lg:grid-cols-2 lg:items-center lg:py-28">
+          <div>
+            <div className="mb-4 inline-flex items-center rounded-full border border-amber-400/30 bg-amber-500/10 px-4 py-1 text-sm tracking-wide text-amber-200">
+              Stormy Point Bird Dogs
+            </div>
+            <h1 className="max-w-2xl text-4xl font-semibold leading-tight tracking-tight text-white md:text-6xl">
+              Serious dogs. Honest training. Built for the field.
+            </h1>
+            <p className="mt-6 max-w-xl text-base leading-7 text-stone-300 md:text-lg">
+              A professional sporting-dog business focused on bird dog training, well-bred dogs, dependable kennel care, and performance nutrition.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <a
+                href="#contact"
+                className="rounded-2xl bg-amber-400 px-6 py-3 text-sm font-semibold text-stone-950 shadow-lg transition hover:-translate-y-0.5"
+              >
+                Book a Consultation
+              </a>
+              <a
+                href="#services"
+                className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white backdrop-blur transition hover:bg-white/10"
+              >
+                Explore Services
+              </a>
+            </div>
+            <div className="mt-8 grid gap-3 sm:grid-cols-2">
+              {highlights.map((item) => (
+                <div
+                  key={item}
+                  className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-stone-200"
+                >
+                  {item}
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="relative">
+            <div className="rounded-[2rem] border border-white/10 bg-white/5 p-4 shadow-2xl backdrop-blur">
+              <div className="rounded-[1.5rem] border border-white/10 bg-stone-900 p-8">
+                <div className="mb-6 flex items-center justify-between">
+                  <div>
+                    <p className="text-sm uppercase tracking-[0.2em] text-amber-300">Why Stormy Point</p>
+                    <h2 className="mt-2 text-2xl font-semibold text-white">Built around practical results</h2>
+                  </div>
+                  <div className="rounded-2xl border border-amber-400/30 bg-amber-500/10 px-3 py-2 text-sm text-amber-200">
+                    Field Ready
+                  </div>
+                </div>
+
+                <div className="space-y-4 text-stone-300">
+                  <p>
+                    Whether you need a young dog started right, dependable kennel care, or guidance choosing feed for a hard-charging dog, the goal is simple: clear communication and quality work.
+                  </p>
+                  <p>
+                    This brand is designed for hunters, working-dog owners, and families who want dogs with drive, structure, and manners.
+                  </p>
+                </div>
+
+                <div className="mt-8 grid gap-4 sm:grid-cols-3">
+                  {dogs.map((dog) => (
+                    <div key={dog.name} className="rounded-2xl border border-white/10 bg-black/20 p-4">
+                      <h3 className="text-sm font-semibold text-white">{dog.name}</h3>
+                      <p className="mt-2 text-sm leading-6 text-stone-400">{dog.text}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" className="mx-auto max-w-7xl px-6 py-16 md:px-10 md:py-24">
+        <div className="max-w-2xl">
+          <p className="text-sm uppercase tracking-[0.2em] text-amber-300">Services</p>
+          <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white md:text-4xl">
+            Everything centered around better dogs and better owners
+          </h2>
+          <p className="mt-4 text-stone-400">
+            Set this site up as a full-service business or trim it down to just the pieces you want to offer right now.
+          </p>
+        </div>
+
+        <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          {services.map((service) => (
+            <div
+              key={service.title}
+              className="rounded-[1.75rem] border border-white/10 bg-white/5 p-6 shadow-lg transition hover:-translate-y-1 hover:bg-white/[0.07]"
+            >
+              <h3 className="text-xl font-semibold text-white">{service.title}</h3>
+              <p className="mt-3 text-sm leading-7 text-stone-400">{service.description}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="border-y border-white/10 bg-white/[0.03]">
+        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-16 md:px-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center md:py-24">
+          <div>
+            <p className="text-sm uppercase tracking-[0.2em] text-amber-300">About</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white md:text-4xl">
+              A brand with grit, standards, and a real working-dog mindset
+            </h2>
+            <p className="mt-5 max-w-2xl text-base leading-8 text-stone-300">
+              Stormy Point is built for people who want more than a nice-looking dog. The focus is on temperament, trainability, field usefulness, and a process that makes sense from day one.
+            </p>
+            <p className="mt-4 max-w-2xl text-base leading-8 text-stone-400">
+              Replace this section with your personal story, hunting background, training philosophy, NAVHDA involvement, and what sets your program apart.
+            </p>
+          </div>
+
+          <div className="grid gap-4">
+            <div className="rounded-[1.75rem] border border-white/10 bg-stone-900 p-6">
+              <p className="text-sm uppercase tracking-[0.2em] text-stone-400">Good fit for</p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                {[
+                  "Hunters",
+                  "First-time bird dog owners",
+                  "Serious trainers",
+                  "Active families",
+                  "Puppy buyers",
+                  "Boarding clients",
+                ].map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-stone-200"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div className="rounded-[1.75rem] border border-amber-400/20 bg-amber-500/10 p-6">
+              <h3 className="text-xl font-semibold text-white">What you can swap in fast</h3>
+              <ul className="mt-4 space-y-3 text-sm leading-7 text-amber-100/90">
+                <li>• Pricing packages</li>
+                <li>• Puppy application form</li>
+                <li>• Gallery of your dogs and hunts</li>
+                <li>• Testimonials from clients</li>
+                <li>• Contact form and social links</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 py-16 md:px-10 md:py-24">
+        <div className="rounded-[2rem] border border-white/10 bg-gradient-to-br from-stone-900 to-stone-950 p-8 md:p-12">
+          <div className="grid gap-10 lg:grid-cols-2 lg:items-start">
+            <div>
+              <p className="text-sm uppercase tracking-[0.2em] text-amber-300">Next step</p>
+              <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white md:text-4xl">
+                Make it easy for people to reach out
+              </h2>
+              <p className="mt-4 max-w-xl text-stone-400">
+                This layout gives you a strong landing page now. Once you’re ready, we can add real photos, a puppy waitlist form, service pricing, and a contact system that sends leads where you want them.
+              </p>
+            </div>
+
+            <div id="contact" className="rounded-[1.5rem] border border-white/10 bg-white/5 p-6">
+              <h3 className="text-xl font-semibold text-white">Contact Stormy Point</h3>
+              <div className="mt-6 grid gap-4">
+                <input
+                  placeholder="Your name"
+                  className="rounded-2xl border border-white/10 bg-stone-950 px-4 py-3 text-white outline-none placeholder:text-stone-500"
+                />
+                <input
+                  placeholder="Email address"
+                  className="rounded-2xl border border-white/10 bg-stone-950 px-4 py-3 text-white outline-none placeholder:text-stone-500"
+                />
+                <input
+                  placeholder="Phone number"
+                  className="rounded-2xl border border-white/10 bg-stone-950 px-4 py-3 text-white outline-none placeholder:text-stone-500"
+                />
+                <textarea
+                  rows={5}
+                  placeholder="Tell us what you're looking for"
+                  className="rounded-2xl border border-white/10 bg-stone-950 px-4 py-3 text-white outline-none placeholder:text-stone-500"
+                />
+                <button className="rounded-2xl bg-amber-400 px-5 py-3 font-semibold text-stone-950 transition hover:-translate-y-0.5">
+                  Send Inquiry
+                </button>
+              </div>
+              <p className="mt-4 text-xs text-stone-500">
+                Demo form only — we can wire this up to real email, Google Forms, or a CRM next.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer className="border-t border-white/10 px-6 py-8 text-sm text-stone-500 md:px-10">
+        <div className="mx-auto flex max-w-7xl flex-col gap-3 md:flex-row md:items-center md:justify-between">
+          <p>© 2026 Stormy Point Bird Dogs</p>
+          <p>Built for sporting dogs, hunting homes, and serious owners.</p>
+        </div>
+      </footer>
+    </div>
+  );
+}
